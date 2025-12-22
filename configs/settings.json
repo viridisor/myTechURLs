@@ -1,0 +1,7 @@
+{
+    "hot_limit": 100,
+    "hot_window_hours": 24,
+    "threads": 4,
+    "db_path": "news.db",
+    "json_path": "data/data.json"
+}

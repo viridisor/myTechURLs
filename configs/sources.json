@@ -1,0 +1,58 @@
+{
+  "last_updated": "2025-12-22",
+  "rss_type_definition": {
+    "1": "Native RSS",
+    "2": "RSSHub Required"
+  },
+  "sources": [
+    {
+      "name": "eVTOL.news",
+      "region": "International",
+      "rss_type": 1,
+      "rss_url": "https://evtol.news/feed/",
+      "category": "Database & News"
+    },
+    {
+      "name": "eVTOL Insights",
+      "region": "International",
+      "rss_type": 1,
+      "rss_url": "https://evtolinsights.com/feed/",
+      "category": "Business & Analysis"
+    },
+    {
+      "name": "Urban Air Mobility News",
+      "region": "International",
+      "rss_type": 1,
+      "rss_url": "https://www.urbanairmobilitynews.com/feed/",
+      "category": "Infrastructure"
+    },
+    {
+      "name": "飞行汽车之家",
+      "region": "China",
+      "rss_type": 1,
+      "rss_url": "https://flyingcarevtol.com/feed/",
+      "category": "Comprehensive"
+    },
+    {
+      "name": "通航圈 (微信公众号)",
+      "region": "China",
+      "rss_type": 2,
+      "rss_url": "https://rsshub.app/wechat/msghistory/gh_xxxxxxxx",
+      "category": "General Aviation"
+    },
+    {
+      "name": "小鹏汇天 (微信公众号)",
+      "region": "China",
+      "rss_type": 2,
+      "rss_url": "https://rsshub.app/wechat/msghistory/gh_yyyyyyyy",
+      "category": "Manufacturer"
+    },
+    {
+      "name": "EASA AAM News",
+      "region": "Europe",
+      "rss_type": 1,
+      "rss_url": "https://www.easa.europa.eu/en/rss/news",
+      "category": "Regulatory"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+name: Auto Update Tech News
+
+on:
+  schedule:
+    # 每小时第 0 分钟自动运行 (UTC 时间)
+    - cron: '0 * * * *'
+  workflow_dispatch: # 允许你在 GitHub 界面上手动点击运行
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.9'
+
+      - name: Install dependencies
+        run: |
+          pip install requests beautifulsoup4
+          # 如果你有其他依赖（如 lxml），请在这里添加
+
+      - name: Run Crawler
+        run: python crawler.py
+
+      - name: Commit and Push changes
+        run: |
+          git config --local user.name "github-actions[bot]"
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          
+          # 检查文件是否有变化，避免无意义的提交
+          git add data/data.json
+          # 如果你决定在仓库中保留 SQLite 文件进行持久化，取消下面这行的注释
+          # git add news.db 
+          
+          git commit -m "chore: auto update news data [$(date +'%Y-%m-%d %H:%M')]" || exit 0
+          git push
