@@ -1,7 +1,7 @@
 [
   {
+    "category": "evtol",
     "source": "eVTOL News",
-    "domain": "evtol.news",
     "articles": [
       { "title": "Archer Midnight Completes First Flight Test Phase", "link": "#", "time": "1h" },
       { "title": "Joby Aviation Receives FAA Certification for Elevate", "link": "#", "time": "3h" },
@@ -57,24 +57,11 @@
     ]
   },
   {
-    "source": "Vertical Mag",
+    "category": "automotive",
+    "source": "Autonomous Driving",
     "domain": "verticalmag.com",
     "articles": [
-      { "title": "Global Helicopter Fleet Growth Forecast 2025", "link": "#", "time": "2h" },
-      { "title": "Bell 525 Relentless Progressing Toward Certification", "link": "#", "time": "4h" },
-      { "title": "Airbus H160 Enters Service in North America", "link": "#", "time": "6h" },
-      { "title": "Leonardo AW139 Reaches 4 Million Flight Hours", "link": "#", "time": "10h" },
-      { "title": "Sikorsky RAIDER X Competitive Prototype Status", "link": "#", "time": "15h" },
-      { "title": "Milestone Aviation Expands Lease Portfolio", "link": "#", "time": "1d" },
-      { "title": "Robinson Helicopter Safety Updates for R44/R66", "link": "#", "time": "1d" },
-      { "title": "Bristow Group Expands Offshore Wind Contracts", "link": "#", "time": "2d" },
-      { "title": "Garmin G1000H NXi Available for Bell 505", "link": "#", "time": "2d" },
-      { "title": "Kaman K-MAX Heavy Lift Firefighting Ops", "link": "#", "time": "3d" },
-      { "title": "Pratt & Whitney PT6 Engine Reliability Milestones", "link": "#", "time": "3d" },
-      { "title": "CHC Helicopter Restructuring Completion Updates", "link": "#", "time": "4d" },
-      { "title": "The Rise of Hybrid-Electric Heavy Lift Solutions", "link": "#", "time": "5d" },
-      { "title": "Wildfire Suppression: The Role of New Platforms", "link": "#", "time": "5d" },
-      { "title": "Heli-Expo 2025: What to Expect in Anaheim", "link": "#", "time": "6d" }
+      { "title": "Global Helicopter Fleet Growth Forecast 2025", "link": "#", "time": "2h" }
     ]
   },
   {
